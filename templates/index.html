@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Секретная база данных КНБ 🕵️‍♂️</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <style>
+        body {
+    background: linear-gradient(120deg, #001F3F, #003366);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.6);
+    width: 80%;
+    max-width: 700px;
+}
+
+h1 {
+    text-align: center;
+    color: #00bfff;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 20px;
+    opacity: 0.8;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    width: 150px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #00bfff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #0088cc;
+}
+
+.message {
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border-bottom: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+    </style>
+    <div class="container">
+        <h1>🔒 Секретная база КНБ</h1>
+        <p class="subtitle">Введите данные, чтобы найти человека в базе</p>
+
+        <form method="POST">
+            <input type="text" name="name" placeholder="Имя">
+            <input type="text" name="city" placeholder="Город">
+            <input type="number" name="age" placeholder="Возраст">
+            <button type="submit">Найти</button>
+        </form>
+
+        <p class="message">{{ message }}</p>
+
+        {% if results %}
+        <table>
+            <tr>
+                <th>Имя</th>
+                <th>Город</th>
+                <th>Возраст</th>
+                <th>Досье</th>
+            </tr>
+            {% for r in results %}
+            <tr>
+                <td>{{ r.name }}</td>
+                <td>{{ r.city }}</td>
+                <td>{{ r.age }}</td>
+                <td>{{ r.info }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+        {% endif %}
+    </div>
+</body>
+</html>

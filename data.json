@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Леонардо",
+    "city": "Нью-Йорк",
+    "age": 18,
+    "status": "Активен",
+    "info": "Лидер команды, мастер меча",
+    "social_handle": "leo_ninja",
+    "phone": "000-LEO-001",
+    "photo_match": true
+  },
+  {
+    "name": "Рафаэль",
+    "city": "Нью-Йорк",
+    "age": 18,
+    "status": "Активен",
+    "info": "Грубый характер, мастер сай",
+    "social_handle": "raph_turtle",
+    "phone": "000-RAP-002",
+    "photo_match": true
+  },
+  {
+    "name": "Микеланджело",
+    "city": "Нью-Йорк",
+    "age": 17,
+    "status": "Активен",
+    "info": "Веселый, любит пиццу, мастер нунчак",
+    "social_handle": "mikey_slice",
+    "phone": "000-MIK-003",
+    "photo_match": true
+  },
+  {
+    "name": "Донателло",
+    "city": "Нью-Йорк",
+    "age": 18,
+    "status": "Активен",
+    "info": "Гик-командный техник, мастер посоха",
+    "social_handle": "don_tech",
+    "phone": "000-DON-004",
+    "photo_match": true
+  },
+  {
+    "name": "Сплинтер",
+    "city": "Нью-Йорк",
+    "age": 62,
+    "status": "Наставник",
+    "info": "Мастер каратэ, воспитатель черепашек",
+    "social_handle": "master_splinter",
+    "phone": "000-SPL-005",
+    "photo_match": true
+  },
+  {
+    "name": "Эйприл О'Нил",
+    "city": "Нью-Йорк",
+    "age": 29,
+    "status": "Журналист",
+    "info": "Дружит с черепашками, собиратель информации",
+    "social_handle": "april_onil",
+    "phone": "000-APR-006",
+    "photo_match": false
+  },
+  {
+    "name": "Кейси Джонс",
+    "city": "Нью-Йорк",
+    "age": 31,
+    "status": "Помощник",
+    "info": "Уличный боец, союзник команды",
+    "social_handle": "casey_striker",
+    "phone": "000-CASE-007",
+    "photo_match": false
+  },
+  {
+    "name": "Шреддер",
+    "city": "Нью-Йорк",
+    "age": 45,
+    "status": "Враг",
+    "info": "Лидер Кланы Педов, главный антагонист",
+    "social_handle": "shred_master",
+    "phone": "000-SHR-008",
+    "photo_match": true
+  },
+  {
+    "name": "Бибоп",
+    "city": "Нью-Йорк",
+    "age": 34,
+    "status": "Враг",
+    "info": "Пехотинец Шреддера, грубый и сильный",
+    "social_handle": "bebop_bg",
+    "phone": "000-BEB-009",
+    "photo_match": false
+  },
+  {
+    "name": "Рокстеди",
+    "city": "Нью-Йорк",
+    "age": 34,
+    "status": "Враг",
+    "info": "Партнёр Бибопа, силовой боец",
+    "social_handle": "rocksteady_rx",
+    "phone": "000-ROC-010",
+    "photo_match": false
+  },
+  {
+    "name": "Агент 001",
+    "city": "Алматы",
+    "age": 27,
+    "status": "Наблюдение",
+    "info": "Тестовый агент, в базе для проверки",
+    "social_handle": "agent_001",
+    "phone": "7701-001-001",
+    "photo_match": false
+  },
+  {
+    "name": "Агент 002",
+    "city": "Астана",
+    "age": 30,
+    "status": "Активен",
+    "info": "Тестовый агент, учится пробивать по базе",
+    "social_handle": "agent_002",
+    "phone": "7701-002-002",
+    "photo_match": false
+  },
+  {
+    "name": "Доктор Бакс",
+    "city": "Нью-Йорк",
+    "age": 49,
+    "status": "Исследователь",
+    "info": "Ученый, работал над мутагеном",
+    "social_handle": "dr_bax",
+    "phone": "000-DRB-011",
+    "photo_match": false
+  },
+  {
+    "name": "Техник Джуниор",
+    "city": "Шымкент",
+    "age": 22,
+    "status": "Сотрудник",
+    "info": "Помогает тестировать систему, вымышленный",
+    "social_handle": "tech_jr",
+    "phone": "7701-333-444",
+    "photo_match": false
+  },
+  {
+    "name": "Мистер Х",
+    "city": "ГородX",
+    "age": 40,
+    "status": "Неизвестен",
+    "info": "Тёмная фигура, используется для тестов",
+    "social_handle": "mister_x",
+    "phone": "000-XXX-000",
+    "photo_match": false
+  }
+]
